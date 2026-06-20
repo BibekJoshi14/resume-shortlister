@@ -1,0 +1,6 @@
+streamlit
+scikit-learn
+pandas
+pdfplumber
+python-docx
+plotly
